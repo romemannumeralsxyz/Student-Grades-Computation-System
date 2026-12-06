@@ -1,0 +1,23 @@
+{% extends "gradescalc/base.html" %}
+{% load static %}
+{% block body_class %}landing{% endblock %}
+{% block content %}
+<main class="stage">
+  <img class="seal" src="{% static 'image/logo.png' %}" alt="Don Andres Soriano National High School seal">
+  <h1 class="school">Don Andres Soriano National High School</h1>
+  <p class="system">Student Grades Computation System</p>
+
+  <section class="panel" aria-label="{{ prompt }}">
+    <p class="prompt">{{ prompt }}</p>
+    {% for option in options %}
+      <a class="choice" href="{{ option.url }}">{{ option.label }}</a>
+      {% if not forloop.last %}<div class="or"><span>OR</span></div>{% endif %}
+    {% endfor %}
+    <nav class="mini-crumbs" aria-label="Breadcrumb">
+      {% for c in crumbs %}{% if c.url %}<a href="{{ c.url }}">{{ c.label }}</a>{% else %}<span>{{ c.label }}</span>{% endif %}{% if not forloop.last %} &rsaquo; {% endif %}{% endfor %}
+    </nav>
+  </section>
+
+  <p class="credit">EST. 2026 Developed by r0m3m4numEra1s</p>
+</main>
+{% endblock %}
