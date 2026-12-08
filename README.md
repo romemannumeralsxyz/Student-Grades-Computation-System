@@ -6,7 +6,7 @@ Python + Django. No database, no login, no external services.
 | Item | Detail |
 |---|---|
 | Project title | Don Andres Soriano National High School Student Grades Computation System |
-| Group members | Barnido, Ladao, Leswe, Madarang, Ycot |
+| Group members | Jerome Barnido, Hilary Janz Ladao, Amir Josias Leswe, Maria Angelita Madarang, Precious Yeasha Ycot |
 | Python version | 3.12, 3.13 or 3.14 |
 | Django version | 5.2 LTS (`>=5.2.8,<5.3`) |
 | Extra package | ReportLab (only for the PDF button) |
